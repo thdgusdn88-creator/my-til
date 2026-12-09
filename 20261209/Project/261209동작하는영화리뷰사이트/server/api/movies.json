@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "title": "별빛 정거장",
+    "year": 2026,
+    "genre": "SF",
+    "runtime": 128,
+    "director": "한서윤",
+    "ageRating": "12세",
+    "status": "상영중",
+    "synopsis": "폐쇄를 앞둔 우주 정거장에 마지막으로 남은 정비사 도윤은 매일 밤 지구로 신호를 보낸다. 어느 날 30년 전에 보낸 듯한 낯선 답신이 도착하고, 도윤은 신호의 주인을 찾기 위해 정거장의 잠긴 구역으로 향한다.",
+    "posterColor": "from-violet-500 to-purple-800",
+    "cast": [
+      { "name": "김도현", "role": "정비사 도윤" },
+      { "name": "이하은", "role": "관제사 서진" },
+      { "name": "박민재", "role": "선장 태오" }
+    ],
+    "reviews": [
+      { "id": 1, "nickname": "영화좋아", "rating": 5, "comment": "마지막 10분 동안 숨도 못 쉬었어요." },
+      { "id": 2, "nickname": "주말관객", "rating": 4, "comment": "우주 장면이 정말 아름답습니다." },
+      { "id": 3, "nickname": "SF덕후", "rating": 4, "comment": "설정이 탄탄하고 결말이 깔끔해요." }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "바다로 가는 버스",
+    "year": 2025,
+    "genre": "드라마",
+    "runtime": 105,
+    "director": "정유진",
+    "ageRating": "전체",
+    "status": "상영중",
+    "synopsis": "한 번도 바다를 본 적 없는 세 친구가 낡은 버스를 타고 동해로 떠난다. 길 위에서 서로의 비밀을 알게 되며 여행은 예상치 못한 방향으로 흘러간다.",
+    "posterColor": "from-sky-400 to-teal-600",
+    "cast": [
+      { "name": "정서준", "role": "민호" },
+      { "name": "최유나", "role": "지아" },
+      { "name": "한지호", "role": "버스 기사" }
+    ],
+    "reviews": [
+      { "id": 1, "nickname": "여행가고싶다", "rating": 4, "comment": "보고 나면 바다가 보고 싶어져요." },
+      { "id": 2, "nickname": "잔잔파", "rating": 5, "comment": "조용한데 오래 남는 영화입니다." },
+      { "id": 3, "nickname": "버스덕", "rating": 3, "comment": "중반이 조금 느리지만 엔딩이 좋아요." }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "마지막 추격",
+    "year": 2025,
+    "genre": "액션",
+    "runtime": 117,
+    "director": "오지훈",
+    "ageRating": "15세",
+    "status": "상영중",
+    "synopsis": "은퇴를 하루 앞둔 베테랑 형사가 우연히 대형 사건의 단서를 발견한다. 남은 시간은 24시간, 그는 마지막 추격에 나선다.",
+    "posterColor": "from-red-600 to-orange-800",
+    "cast": [
+      { "name": "송태강", "role": "형사 강도윤" },
+      { "name": "윤세라", "role": "신입 형사 하나" },
+      { "name": "배진호", "role": "조직의 보스" }
+    ],
+    "reviews": [
+      { "id": 1, "nickname": "액션러버", "rating": 4, "comment": "카체이싱 장면이 시원합니다." },
+      { "id": 2, "nickname": "형사물팬", "rating": 4, "comment": "주인공의 마지막 대사가 인상 깊어요." },
+      { "id": 3, "nickname": "평범관객", "rating": 3, "comment": "전개가 예상 가능하긴 해요." },
+      { "id": 4, "nickname": "밤샘러", "rating": 4, "comment": "시간 가는 줄 모르고 봤어요." }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "고양이 탐정 냥록",
+    "year": 2026,
+    "genre": "애니메이션",
+    "runtime": 92,
+    "director": "강나래",
+    "ageRating": "전체",
+    "status": "상영예정",
+    "synopsis": "동네에서 간식이 하나둘 사라지기 시작하자, 고양이 탐정 냥록이 사건 해결에 나선다. 단서는 발자국 하나와 수상한 생선 냄새뿐이다.",
+    "posterColor": "from-amber-400 to-pink-600",
+    "cast": [
+      { "name": "이나은", "role": "냥록 (목소리)" },
+      { "name": "김하루", "role": "조수 강아지 멍왓슨 (목소리)" }
+    ],
+    "reviews": []
+  }
+]
